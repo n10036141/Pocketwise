@@ -1,0 +1,106 @@
+/* Logo and Website Name */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.brand-logo {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.brand h1 {
+    color: #267C68;
+    font-size: 28px;
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Mobile Logo */
+@media screen and (max-width: 600px) {
+    .brand-logo {
+        width: 38px;
+        height: 38px;
+    }
+
+    .brand h1 {
+        font-size: 23px;
+    }
+}
+
+/* header */
+header {
+    background-color: #DDF3E9;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    border-bottom: 2px solid #BDE8D6;
+}
+
+
+.menu-toggle {
+    background-color: #159A8C;
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 7px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.menu-toggle:hover {
+    background-color: #10796F;
+}
+
+/* Navigation Menu */
+
+.main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 25px;
+    background-color: white;
+    width: 190px;
+    flex-direction: column;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #DCEAE3;
+    z-index: 100;
+}
+
+.main-nav.is-open {
+    display: flex;
+}
+
+.main-nav a {
+    color: #267C68;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.main-nav a:hover {
+    background-color: #EAF7F1;
+    color: #10796F;
+}
+
+/* Footer */
+
+footer {
+    background-color: #BDE8D6;
+    color: #47776B;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 2px solid #A4DCC4;
+}
+
+footer p {
+    margin: 8px;
+}

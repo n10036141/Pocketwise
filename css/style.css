@@ -1,0 +1,150 @@
+body {
+    font-family: Arial, sans-serif;
+    /* background-color: #1ba334; */
+    color: #344B45;
+    margin: 0;
+}
+
+main {
+    width: 90%;
+    margin: 30px auto;
+}
+
+h1, h2 {
+    color: #267C68;
+}
+
+h3 {
+    color: #159A8C;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Attractive content cards */
+main section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #DCEAE3;
+}
+
+/* Buttons */
+button {
+    background-color: #159A8C;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #10796F;
+}
+
+/* Form fields */
+input {
+    padding: 11px;
+    border: 1px solid #C9DED5;
+    border-radius: 7px;
+}
+
+/* Links */
+a {
+    color: #159A8C;
+}
+
+a:hover {
+    color: #267C68;
+}
+
+
+/* Quick Access Section */
+
+.quick-access {
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #DCEAE3;
+}
+
+.quick-access h2 {
+    color: #267C68;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.quick-access > p {
+    color: #47776B;
+    margin-bottom: 20px;
+}
+
+/* Quick Access Cards */
+
+.quick-access-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.quick-card {
+    flex: 1;
+    min-width: 180px;
+    background-color: #EAF7F1;
+    padding: 22px;
+    border-radius: 12px;
+    text-decoration: none;
+    border: 1px solid #DCEAE3;
+    transition: 0.3s;
+}
+
+.quick-card:hover {
+    background-color: #DDF3E9;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 12px #DCEAE3;
+}
+
+.quick-icon {
+    font-size: 32px;
+}
+
+.quick-card h3 {
+    color: #267C68;
+    margin: 12px 0;
+}
+
+.quick-card p {
+    color: #47776B;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.quick-link {
+    display: inline-block;
+    color: #159A8C;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 600px) {
+
+    .quick-access {
+        padding: 18px;
+    }
+
+    .quick-access-container {
+        flex-direction: column;
+    }
+
+    .quick-card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}

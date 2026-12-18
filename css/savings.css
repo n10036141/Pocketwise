@@ -1,0 +1,198 @@
+/* Savings Introduction */
+.savings-intro,
+.savings-page,
+.savings-summary,
+.current-goals {
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 850px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #DCEAE3;
+}
+
+.savings-intro h2,
+.savings-page h2,
+.savings-summary h2,
+.current-goals h2 {
+    color: #267C68;
+    margin-bottom: 15px;
+}
+
+.savings-intro p,
+.current-goals > p {
+    color: #47776B;
+}
+
+/* Create Goal Form */
+
+#savings-form {
+    background-color: #EAF7F1;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+#savings-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    color: #267C68;
+    font-weight: bold;
+}
+
+#savings-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #C9DED5;
+    border-radius: 7px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+#savings-form input:focus {
+    outline: none;
+    border-color: #159A8C;
+    box-shadow: 0 0 5px #BDE8D6;
+}
+
+/* Create Goal Button */
+
+#savings-form button,
+.goal-card button {
+    background-color: #159A8C;
+    color: white;
+    padding: 12px 22px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#savings-form button:hover,
+.goal-card button:hover {
+    background-color: #10796F;
+}
+
+/* Success and Error Messages */
+
+#goal-error {
+    color: #C0392B;
+    font-weight: bold;
+}
+
+#goal-success {
+    color: #159A8C;
+    font-weight: bold;
+}
+
+/* Savings Summary */
+
+.summary-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.summary-card {
+    background-color: #EAF7F1;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.summary-card h3 {
+    color: #47776B;
+    font-size: 16px;
+}
+
+.summary-card p {
+    color: #159A8C;
+    font-size: 23px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* Current Goal Cards */
+
+.goal-card {
+    background-color: #EAF7F1;
+    padding: 22px;
+    margin: 18px 0;
+    border-left: 5px solid #159A8C;
+    border-radius: 10px;
+}
+
+.goal-card h3 {
+    color: #267C68;
+    margin-bottom: 12px;
+}
+
+.goal-card p {
+    color: #47776B;
+    margin: 10px 0;
+}
+
+/* Progress Bar */
+
+.progress-bar {
+    width: 100%;
+    height: 15px;
+    background-color: #D2E5DC;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #159A8C;
+    border-radius: 20px;
+}
+
+/* Update Savings Input */
+
+.goal-card input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    box-sizing: border-box;
+    border: 1px solid #C9DED5;
+    border-radius: 7px;
+}
+
+/* Empty Goals Message */
+
+.empty-message {
+    background-color: #EAF7F1;
+    padding: 20px;
+    border-radius: 10px;
+    color: #47776B;
+    text-align: center;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 600px) {
+
+    .savings-intro,
+    .savings-page,
+    .savings-summary,
+    .current-goals {
+        margin: 15px;
+        padding: 18px;
+    }
+
+    .summary-container {
+        grid-template-columns: 1fr;
+    }
+
+    #savings-form {
+        padding: 18px;
+    }
+
+    .goal-card {
+        padding: 15px;
+    }
+
+}

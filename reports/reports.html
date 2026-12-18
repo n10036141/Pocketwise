@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PocketWise - Financial Reports</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/savings.css">
+    <link rel="stylesheet" href="../css/reports.css">
+    <link rel="stylesheet" href="../css/tips.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <a href="../index.html" class="brand">
+    <img src="../images/pocketwise-logo.webp" alt="PocketWise Logo" class="brand-logo">
+    <h1>PocketWise</h1>
+</a>
+      
+        <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="main-nav">
+            ☰
+        </button>
+        <nav class="main-nav" id="main-nav">
+            <a href="../index.html">Home</a>
+            <a href="../savings/savings.html">Savings</a>
+            <a href="../budget/budget.html">Budget</a>
+            <a href="../expenses/expenses.html">Expenses</a>
+        </nav>
+    </header>
+
+    <main class="reports-page">
+        <!-- Introduction -->
+        <section class="report-intro">
+            <h2>Financial Reports</h2>
+            <p>
+                View your financial activities, track your spending,
+                and understand your savings progress.
+            </p>
+        </section>
+
+        <!-- Monthly Financial Summary -->
+        <section class="financial-summary">
+            <h2>Monthly Financial Summary</h2>
+            <div class="summary-container">
+                <article class="report-card">
+                    <h3>Total Income</h3>
+                    <p id="report-income">$0.00</p>
+                </article>
+
+                <article class="report-card">
+                    <h3>Total Expenses</h3>
+                    <p id="report-expenses">$0.00</p>
+                </article>
+
+                <article class="report-card">
+                    <h3>Remaining Balance</h3>
+                    <p id="report-balance">$0.00</p>
+                </article>
+            </div>
+
+            <p id="report-message"></p>
+        </section>
+        <!-- Expense Categories -->
+        <section class="expense-report">
+            <h2>Expense Categories</h2>
+            <p>See how your money is spent in different categories.</p>
+            <div id="category-list">
+                <p class="empty-report">
+                    No expense information available yet.
+                </p>
+            </div>
+        </section>
+
+        <!-- Savings Report -->
+        <section class="savings-report">
+            <h2>Savings Report</h2>
+            <div class="summary-container">
+                <article class="report-card">
+                    <h3>Total Savings</h3>
+                    <p id="report-savings">$0.00</p>
+                </article>
+
+                <article class="report-card">
+                    <h3>Total Savings Targets</h3>
+                    <p id="report-target">$0.00</p>
+                </article>
+
+                <article class="report-card">
+                    <h3>Completed Goals</h3>
+                    <p id="completed-goals">0</p>
+                </article>
+            </div>
+            <h3 class="progress-heading">Overall Savings Progress</h3>
+            <div class="progress-bar">
+                <div class="progress-fill" id="report-progress"></div>
+            </div>
+            <p id="progress-text">0% Completed</p>
+        </section>
+
+        <!-- Financial Insights -->
+        <section class="financial-insights">
+            <h2>Financial Insights</h2>
+            <div id="insights-list">
+                <p>Start creating savings goals to receive financial insights.</p>
+            </div>
+        </section>
+    </main>
+
+<!-- Quick Access Section -->
+<section class="quick-access">
+    <h2>Quick Access</h2>
+    <p>Explore other sections of your PocketWise account.</p>
+    <div class="quick-access-container">
+        <!-- Savings Card -->
+        <a href="../savings/savings.html" class="quick-card">
+            <span class="quick-icon">💰</span>
+            <h3>Savings</h3>
+            <p>Create goals and track your savings progress.</p>
+            <span class="quick-link">Explore Savings →</span>
+        </a>
+
+        <!-- Reports Card -->
+        <a href="../reports/reports.html" class="quick-card">
+            <span class="quick-icon">📊</span>
+            <h3>Reports</h3>
+            <p>Review your income, expenses and financial summary.</p>
+            <span class="quick-link">View Reports →</span>
+        </a>
+
+        <!-- Tips Card -->
+        <a href="../tips/tips.html" class="quick-card">
+            <span class="quick-icon">💡</span>
+            <h3>Money-Saving Tips</h3>
+            <p>Discover useful ideas to save more money.</p>
+            <span class="quick-link">Explore Tips →</span>
+        </a>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 PocketWise</p>
+    </footer>
+    <!-- JavaScript Files -->
+    <script src="../js/main.js" defer></script>
+    <script src="../js/pages/reports.js" defer></script>
+</body>
+</html>

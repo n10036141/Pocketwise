@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PocketWise - Money-Saving Tips</title>
+     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/savings.css">
+    <link rel="stylesheet" href="../css/reports.css">
+    <link rel="stylesheet" href="../css/tips.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header>
+        <a href="../index.html" class="brand"> 
+            <img src="../images/pocketwise-logo.webp" alt="PocketWise Logo" class="brand-logo">
+    <h1>PocketWise</h1>
+</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav">
+            ☰
+        </button>
+
+        <nav class="main-nav" id="main-nav">
+            <a href="../index.html">Home</a>
+            <a href="../savings/savings.html">Savings</a>
+            <a href="../budget/budget.html">Budget</a>
+            <a href="../expenses/expenses.html">Expenses</a>
+        </nav>
+    </header>
+
+    <main class="tips-page">
+        <!-- Introduction -->
+        <section>
+            <h2>Money-Saving Tips</h2>
+            <p>
+                Here are some simple ways to manage your money better and develop healthy financial habits.
+            </p>
+        </section>
+
+        <!-- Food Tips -->
+        <section>
+            <h2>Food and Groceries</h2>
+            <ul>
+                <li>Cook meals at home.</li>
+                <li>Make a shopping list before buying groceries.</li>
+                <li>Compare prices before purchasing items.</li>
+            </ul>
+
+            <button class="save-tip" data-tip="Food and Groceries">
+                Save Tip
+            </button>
+        </section>
+
+        <!-- Transportation Tips -->
+        <section>
+            <h2>Transportation</h2>
+            <ul>
+                <li>Use public transportation.</li>
+                <li>Walk when the destination is nearby.</li>
+                <li>Share rides with friends.</li>
+            </ul>
+            <button class="save-tip" data-tip="Transportation">
+                Save Tip
+            </button>
+        </section>
+
+        <!-- Shopping Tips -->
+        <section>
+            <h2>Shopping</h2>
+            <ul>
+                <li>Avoid unnecessary shopping.</li>
+                <li>Look for discounts and sales.</li>
+                <li>Compare prices before buying products.</li>
+            </ul>
+
+            <button class="save-tip" data-tip="Shopping">
+                Save Tip
+            </button>
+        </section>
+
+        <!-- Weekly Saving Challenge -->
+        <section class="weekly-challenge">
+            <h2>Weekly Saving Challenge</h2>
+            <p>
+                Try to save $20 this week by reducing unnecessary expenses.
+            </p>
+
+            <label>
+                <input type="checkbox" id="weekly-challenge">I completed this week's challenge.
+            </label>
+            <p id="challenge-message"></p>
+        </section>
+
+        <!-- Saving Checklist -->
+        <section class="saving-checklist">
+            <h2>My Saving Checklist</h2>
+            <ul>
+                <li>
+                    <label> <input type="checkbox" class="saving-task" value="Track my daily expenses">
+                        Track my daily expenses.
+                    </label>
+                </li>
+
+                <li>
+                    <label> <input type="checkbox" class="saving-task" value="Avoid unnecessary purchases">
+                        Avoid unnecessary purchases.
+                    </label>
+                </li>
+
+                <li>
+                    <label> <input type="checkbox" class="saving-task" value="Save money every week">
+                        Save money every week.
+                    </label>
+                </li>
+
+                <li>
+                    <label> <input type="checkbox" class="saving-task" value="Compare prices before shopping">
+                        Compare prices before shopping.
+                    </label>
+                </li>
+            </ul>
+            <p id="checklist-message"></p>
+        </section>
+
+        <!-- Add Your Own Saving Tip -->
+        <section class="add-tip-section">
+            <h2>Share Your Own Saving Tip</h2>
+            <p>
+                Have a useful idea? Add your own money-saving tip here.
+            </p>
+            <form id="tip-form">
+                <label for="tip-category">Select Category</label>
+                <select id="tip-category" required>
+                    <option value="">Choose a category</option>
+                    <option value="Food">Food and Groceries</option>
+                    <option value="Transportation">Transportation</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="tip-description">Your Saving Tip</label>
+                <textarea id="tip-description" placeholder="Write your money-saving tip here..." rows="4"required></textarea>
+                <button type="submit">Add My Tip</button>
+                <p id="tip-error"></p>
+                <p id="tip-success"></p>
+            </form>
+        </section>
+
+        <!-- My Favourite Tips -->
+        <section class="favourite-section">
+            <h2>My Favourite Tips</h2>
+            <div id="favourite-list">
+                <p>No favourite tips saved yet.</p>
+            </div>
+        </section>
+
+        <!-- My Personal Tips -->
+        <section class="personal-tips-section">
+            <h2>My Personal Saving Tips</h2>
+            <div id="personal-tips">
+                <p>No personal tips added yet.</p>
+            </div>
+        </section>
+    </main>
+
+<!-- Quick Access Section -->
+<section class="quick-access">
+    <h2>Quick Access</h2>
+    <p>Explore other sections of your PocketWise account.</p>
+    <div class="quick-access-container">
+        <!-- Savings Card -->
+        <a href="../savings/savings.html" class="quick-card">
+            <span class="quick-icon">💰</span>
+            <h3>Savings</h3>
+            <p>Create goals and track your savings progress.</p>
+            <span class="quick-link">Explore Savings →</span>
+        </a>
+
+        <!-- Reports Card -->
+        <a href="../reports/reports.html" class="quick-card">
+            <span class="quick-icon">📊</span>
+            <h3>Reports</h3>
+            <p>Review your income, expenses and financial summary.</p>
+            <span class="quick-link">View Reports →</span>
+        </a>
+
+        <!-- Tips Card -->
+        <a href="../tips/tips.html" class="quick-card">
+            <span class="quick-icon">💡</span>
+            <h3>Money-Saving Tips</h3>
+            <p>Discover useful ideas to save more money.</p>
+            <span class="quick-link">Explore Tips →</span>
+        </a>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 PocketWise</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js" defer></script>
+    <script src="../js/pages/tips.js" defer></script>
+</body>
+</html>

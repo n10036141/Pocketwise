@@ -1,0 +1,196 @@
+/* Money-Saving Tips Page */
+.tips-page {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 10px;
+}
+
+.tips-page section {
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #DCEAE3;
+}
+
+.tips-page h2 {
+    color: #267C68;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.tips-page h3 {
+    color: #159A8C;
+}
+
+.tips-page p {
+    color: #47776B;
+    line-height: 1.6;
+}
+
+/* Food, Transportation and Shopping */
+.tips-page main section:nth-child(2),
+.tips-page main section:nth-child(3),
+.tips-page main section:nth-child(4) {
+    background-color: #EAF7F1;
+}
+
+.tips-page li {
+    margin-bottom: 12px;
+    color: #47776B;
+}
+
+/* Save Tip Buttons */
+.save-tip {
+    background-color: #159A8C;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.save-tip:hover {
+    background-color: #10796F;
+}
+
+/* Weekly Challenge */
+.weekly-challenge {
+    background-color: #FFF0E5 !important;
+    border-left: 5px solid #E59B55;
+}
+
+/* Saving Checklist */
+.saving-checklist {
+    background-color: #EEE9FA !important;
+    border-left: 5px solid #9B85CC;
+}
+
+.saving-checklist input,
+.weekly-challenge input {
+    margin-right: 10px;
+    width: 16px;
+    height: 16px;
+}
+
+.saving-checklist label,
+.weekly-challenge label {
+    color: #47776B;
+    cursor: pointer;
+}
+
+/* Add Your Own Tip */
+.add-tip-section {
+    background-color: #FFFFFF;
+}
+
+#tip-form {
+    background-color: #EAF7F1;
+    padding: 22px;
+    border-radius: 12px;
+}
+
+#tip-form label {
+    display: block;
+    color: #267C68;
+    font-weight: bold;
+    margin: 15px 0 8px;
+}
+
+#tip-form input,
+#tip-form select,
+#tip-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #C9DED5;
+    border-radius: 7px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+#tip-form textarea {
+    resize: vertical;
+}
+
+#tip-form input:focus,
+#tip-form select:focus,
+#tip-form textarea:focus {
+    outline: none;
+    border-color: #159A8C;
+    box-shadow: 0 0 5px #BDE8D6;
+}
+
+#tip-form button {
+    background-color: #159A8C;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    margin-top: 18px;
+    cursor: pointer;
+}
+
+#tip-form button:hover {
+    background-color: #10796F;
+}
+
+/* Success and Error Messages */
+#tip-error {
+    color: #C0392B;
+    font-weight: bold;
+}
+
+#tip-success,
+#challenge-message,
+#checklist-message {
+    color: #267C68;
+    font-weight: bold;
+}
+
+/* Favourite and Personal Tips */
+#favourite-list article,
+#personal-tips article {
+    background-color: #EAF7F1;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border-left: 5px solid #159A8C;
+}
+
+#favourite-list button,
+#personal-tips button {
+    background-color: #159A8C;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+#favourite-list button:hover,
+#personal-tips button:hover {
+    background-color: #10796F;
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 600px) {
+    .tips-page {
+        margin: 15px;
+        padding: 0;
+    }
+
+    .tips-page section {
+        padding: 18px;
+    }
+
+    .tips-page h2 {
+        font-size: 21px;
+    }
+
+    #tip-form {
+        padding: 15px;
+    }
+
+}

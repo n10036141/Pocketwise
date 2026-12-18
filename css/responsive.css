@@ -1,0 +1,156 @@
+/* desktop- 1024px and above */
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+}
+
+/* Make forms fit their containers */
+form {
+    max-width: 100%;
+}
+
+input {
+    max-width: 100%;
+}
+
+button {
+    min-height: 44px;
+    min-width: 44px;
+}
+/* TABLET SCREEN - 600px to 1023px */
+
+@media screen and (min-width: 600px) and (max-width: 1023px) {
+
+    header {
+        padding: 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    main {
+        width: 92%;
+    }
+
+    /* Reports summary cards */
+    .reports-page main section:nth-child(2) article {
+        width: 47%;
+        margin: 1%;
+    }
+
+    /* Tips cards */
+    .tips-page main section:nth-child(2),
+    .tips-page main section:nth-child(3),
+    .tips-page main section:nth-child(4) {
+        width: 47%;
+        margin: 1%;
+    }
+
+    /* Savings form */
+    .savings-page form {
+        width: 90%;
+    }
+}
+
+   /* MOBILE SCREEN - BELOW 600px */
+
+@media screen and (max-width: 599px) {
+
+    /* Header */
+    header {
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    /* Navigation */
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+        width: 100%;
+    }
+
+    nav a {
+        padding: 12px;
+        margin: 3px;
+        min-height: 44px;
+    }
+
+    /* Main content */
+    main {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    main section {
+        padding: 18px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    /* Savings form */
+    .savings-page form {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .savings-page input {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    .savings-page button {
+        width: 100%;
+    }
+
+    /* Reports summary cards */
+    .reports-page main section:nth-child(2) article {
+        display: block;
+        width: 100%;
+        margin: 12px 0;
+    }
+
+    /* Tips cards */
+
+    .tips-page main section:nth-child(2),
+    .tips-page main section:nth-child(3),
+    .tips-page main section:nth-child(4) {
+        display: block;
+        width: 100%;
+        margin: 12px 0;
+    }
+
+    /* Footer */
+    footer {
+        padding: 20px 10px;
+    }
+
+    /* Buttons and inputs */
+    button,
+    input {
+        font-size: 16px;
+    }
+}
